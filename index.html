@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Child Support Arrears Interest by State: What the Data Shows</title>
+<meta name="description" content="Child support arrears interest by state, from a 51-jurisdiction dataset: who charges 10% or 12%, who charges none, and where the rules are still unsettled.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Which states charge the highest interest on child support arrears?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In the SupportDecode dataset, Kentucky shows 12 percent compounded annually, though courts have discretion over awarding it. Several states, including California, Arizona, Arkansas, Iowa and Kansas, show 10 percent. Older balances in states like Georgia and Colorado may also carry 12 percent for periods before their rate changes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do all states charge interest on unpaid child support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Michigan charges no interest and allows only a court-ordered surcharge after a willful-nonpayment finding, and Minnesota stopped interest on support judgments from August 1, 2022. In several other states the rule is unclear or depends on a court judgment, so the dataset leaves those rows without a number."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does interest on child support arrears compound?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually not. Most rows in the dataset show simple interest or an inferred simple method, meaning interest is figured on unpaid principal only. Kentucky is a clear exception, compounding annually. Colorado allows annual compounding on current debt, and its pre-July-2021 rule allowed monthly compounding."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Child Support Arrears Interest by State: Reading a 51-Jurisdiction Dataset",
+ "author": {
+  "@type": "Organization",
+  "name": "SupportDecode Team"
+ },
+ "datePublished": "2026-12-03",
+ "description": "Child support arrears interest by state, from a 51-jurisdiction dataset: who charges 10% or 12%, who charges none, and where the rules are still unsettled."
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#27272a;font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.65}
+.top{border-bottom:1px solid #e4e4e7}
+.top-in{max-width:760px;margin:0 auto;padding:40px 20px 28px}
+.label{display:inline-block;margin:0 0 12px;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#dc2626;border-bottom:2px solid #dc2626}
+h1,h2,h3,.toc-h,.stats,table{font-family:"Inter Tight",system-ui,sans-serif}
+.top h1{font-size:2.3rem;line-height:1.12;font-weight:800;margin:0 0 10px;color:#18181b}
+.sub{margin:0;color:#52525b;font-style:italic}
+.wrap{max-width:720px;margin:0 auto;padding:26px 20px 44px}
+h2{font-size:1.4rem;line-height:1.25;margin:2em 0 .5em;color:#18181b}
+h3{font-size:1.05rem;margin:1.3em 0 .3em}
+p{margin:0 0 1em}
+a{color:#1d4ed8;text-underline-offset:3px}
+.toc{border-left:3px solid #2563eb;padding:6px 16px}
+.toc-h{margin:0 0 4px;font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:#2563eb}
+.toc ol{margin:0;padding-left:20px;font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stats div{border-top:4px solid #2563eb;background:#f8fafc;padding:14px}
+.stats div:nth-child(3){border-top-color:#dc2626}
+.stats strong{display:block;font-size:2.4rem;line-height:1;font-weight:800;color:#1e3a8a}
+.stats div:nth-child(3) strong{color:#b91c1c}
+.stats span{font-size:.88rem;color:#3f3f46}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:14px 0 6px}
+caption{text-align:left;font-weight:700;padding-bottom:6px}
+th{text-align:left;border-bottom:2px solid #18181b;padding:7px 8px}
+td{border-bottom:1px solid #e4e4e7;padding:7px 8px;vertical-align:top}
+td.num{font-weight:700;color:#1e3a8a;white-space:nowrap}
+td.none{font-weight:700;color:#b91c1c}
+.src{font-size:.85rem;color:#52525b}
+.foot{border-top:4px solid #18181b;text-align:center;padding:22px 16px;font-family:"Inter Tight",sans-serif;color:#3f3f46}
+.foot p{margin:.2em 0}
+@media (max-width:600px){.top h1{font-size:1.65rem}.stats{grid-template-columns:1fr}table{font-size:.8rem}body{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in"><p class="label">Data brief</p><h1>Child Support Arrears Interest by State: Reading a 51-Jurisdiction Dataset</h1><p class="sub">Same unpaid balance, very different totals, depending on where the order was entered.</p></div></header>
+<main class="wrap">
+<nav class="toc" aria-label="Contents"><p class="toc-h">On this page</p><ol><li><a href="#numbers">Child support arrears interest by state: the headline numbers</a></li><li><a href="#table">Interest on child support arrears: a sample of the rows</a></li><li><a href="#patterns">Three patterns in the data</a></li><li><a href="#forgiven">Can child support arrears be forgiven?</a></li><li><a href="#enforcement">Child support enforcement beyond interest</a></li><li><a href="#faq">Questions parents ask</a></li></ol></nav>
+<article>
+<p>Two parents each owe $10,000 in back support. One owes it under a rule that can add 12 percent a year. The other lives in a state where support debt has carried no interest at all since 2022. Questions about child support arrears interest by state usually get a one-line answer, and that one line is often wrong, because the rules split along rate, method, start date and who actually adds the interest to the ledger. This brief reads the numbers in <a href="https://supportdecode.com/research/child-support-arrears-interest-by-state/">SupportDecode's 50-state arrears interest dataset</a> (version 2026-11-26.1) and pulls out what a parent can use.</p>
+<section id="numbers"><h2>Child support arrears interest by state: the headline numbers</h2>
+<div class="stats"><div><strong>51</strong><span>jurisdictions covered: all 50 states plus DC</span></div><div><strong>35</strong><span>with a positive rate published where a current number is source-supported</span></div><div><strong>9</strong><span>rows still under review, shown without an invented number</span></div></div>
+<p>Another 10 jurisdictions run variable or split regimes, where one flat rate would hide a real rule. A blank in the dataset means "not safely established," never zero. That is a deliberate choice: a guessed rate on a debt ledger can cost real money.</p>
+</section>
+<section id="table"><h2>Interest on child support arrears: a sample of the rows</h2>
+<table><caption>Selected rows from the dataset</caption>
+<tr><th>State</th><th>Rate</th><th>What sits behind it</th></tr>
+<tr><td>California</td><td class="num">10%</td><td>Simple interest on the unpaid principal of a money judgment, running from each installment's due date</td></tr>
+<tr><td>Kentucky</td><td class="num">12%</td><td>Compounded annually, but awarding it is within the family court's discretion</td></tr>
+<tr><td>Illinois</td><td class="num">9%</td><td>Simple, figured monthly; since January 1, 2021 the state agency no longer adds it on its own</td></tr>
+<tr><td>Georgia</td><td class="num">7%</td><td>For arrears from January 1, 2007 (12% before), starting 30 days after a payment is due; a court may waive or reduce it</td></tr>
+<tr><td>Colorado</td><td class="num">10%</td><td>Since July 1, 2021; earlier interest used 12%, so old ledgers mix two regimes</td></tr>
+<tr><td>Massachusetts</td><td class="num">6%</td><td>Shown as 12 months at 0.5%, on past-due principal over $500, plus a separate 0.5% monthly penalty</td></tr>
+<tr><td>Florida</td><td class="num">Varies</td><td>Judgment rate set quarterly by the Chief Financial Officer and fixed when the judgment is obtained</td></tr>
+<tr><td>Michigan</td><td class="none">None</td><td>No interest; a court may order a surcharge only after finding the failure to pay was willful</td></tr>
+<tr><td>Minnesota</td><td class="none">0%</td><td>No interest on support judgments since August 1, 2022; interest accrued before then stays owed</td></tr>
+</table>
+<p class="src">Source: SupportDecode arrears interest dataset, rows reviewed November 25 to 26, 2026.</p>
+</section>
+<section id="patterns"><h2>Three patterns in the data</h2>
+<h3>1. The rate is often a judgment rate</h3>
+<p>Many states do not have a child-support-specific rate. They borrow the general rate on court judgments and treat each missed payment as a judgment when it comes due. Hawaii's 10 percent and Idaho's judgment-date rate work that way.</p>
+<h3>2. Who adds the interest matters</h3>
+<p>Some agencies calculate interest automatically. Others leave it to a court or to the parent who is owed. In those states the agency balance may show principal only, and the parent who is owed may need to ask a court for interest.</p>
+<h3>3. History changes the math</h3>
+<p>Colorado, Georgia and Alabama each changed rates at a known date. A balance that spans those dates needs a ledger by period. For a plain-English take on how monthly interest builds up, see the <a href="https://supportdecode.com/guides/child-support-arrears-interest/">step-by-step arrears interest explainer on SupportDecode</a>.</p>
+</section>
+<section id="forgiven"><h2>Can child support arrears be forgiven?</h2>
+<p>Sometimes, and mostly when the debt is owed to the state rather than to the other parent. The dataset notes several programs: Maryland can cut state-assigned arrears by 50 percent after 12 months of payments and to zero after 24; Alaska can forgive arrears owed to the state in steps over six years; Alabama courts may rebate interest after twelve months of qualifying payments, with the written agreement of each party owed interest. Debt owed to a parent generally cannot be waived without that parent's consent. More detail is in <a href="https://supportdecode.com/blog/can-child-support-arrears-be-forgiven/">this rundown of when arrears can be reduced</a>.</p>
+</section>
+<section id="enforcement"><h2>Child support enforcement beyond interest</h2>
+<p>Interest is only one lever. The federal program's <a href="https://acf.gov/sites/default/files/documents/ocse/foreword_0.pdf">Child Support Handbook from the federal child support office</a> lists collection tools that include income withholding, license suspension, liens, passport denial and tax refund offset. The handbook is an older publication, but it explains why the toolkit looks alike from state to state: the program runs as a federal, state, local and tribal partnership, even though interest rules vary widely.</p>
+</section>
+<section id="faq"><h2>Questions parents ask</h2>
+<h3>Which states charge the highest interest on child support arrears?</h3>
+<p>In the SupportDecode dataset, Kentucky shows 12 percent compounded annually, though courts have discretion over awarding it. Several states, including California, Arizona, Arkansas, Iowa and Kansas, show 10 percent. Older balances in states like Georgia and Colorado may also carry 12 percent for periods before their rate changes.</p>
+<h3>Do all states charge interest on unpaid child support?</h3>
+<p>No. Michigan charges no interest and allows only a court-ordered surcharge after a willful-nonpayment finding, and Minnesota stopped interest on support judgments from August 1, 2022. In several other states the rule is unclear or depends on a court judgment, so the dataset leaves those rows without a number.</p>
+<h3>Does interest on child support arrears compound?</h3>
+<p>Usually not. Most rows in the dataset show simple interest or an inferred simple method, meaning interest is figured on unpaid principal only. Kentucky is a clear exception, compounding annually. Colorado allows annual compounding on current debt, and its pre-July-2021 rule allowed monthly compounding.</p>
+</section>
+</article>
+</main>
+<footer class="foot"><p>Written by the SupportDecode Team</p><p><small><em>Estimates are informational, not legal advice.</em></small></p></footer>
+</body>
+</html>
